@@ -18,9 +18,9 @@ Setup
     * If using Java, delete and rename vice-versa
     * If using another language (with instructor permission), create your own `Makefile` and main file and update GitHub actions accordingly. See "Choosing a Language" below for more info.
 3. Inside your clone of `template/`, clone the grader and runtime repos. Add them to your gitignore. Build the runtime repo too:
-   - `git clone https://github.com/utah-cs4470-sp25/grader.git`
+   - `git clone https://github.com/utah-cs4470-fa26/grader.git`
    - `echo "grader/\nrt/" >> .gitignore`
-   - `git clone https://github.com/utah-cs4470-sp25/runtime rt; cd rt; make; cd ..;`
+   - `git clone https://github.com/utah-cs4470-fa26/runtime rt; cd rt; make; cd ..;`
 4. For HW1, make an examples folder too. Put your HW1 work there:
    - `mkdir examples`
 
@@ -28,8 +28,8 @@ Setup
 Choosing a Language
 -------------------
 
-This repository supports work in Java (19) or
-Python (3.10). It correspondingly includes starter files
+This repository supports work in Java or
+Python. It correspondingly includes starter files
 `compiler.java` and `compiler.py`. Each starter file
 compiles and runs, doing nothing and returning successfully. For each
 language there is also a Makefile: `Makefile_java`
